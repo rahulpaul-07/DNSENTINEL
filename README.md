@@ -6,7 +6,7 @@
 
 ## 🏛️ System Architecture
 
-DNSentinel follow a distributed, high-performance architecture:
+DNSentinel follows a distributed, high-performance architecture:
 
 -   **Backend (Python/FastAPI)**: High-throughput packet ingestion, intelligence cross-referencing, and multi-model machine learning inference.
 -   **Security Store (SQLite/SQLAlchemy)**: Persistent central ledger for forensic longevity and historical threat hunting.
@@ -91,8 +91,5 @@ docker-compose up --build
 | `is_blocked` | Containment status (SOAR) |
 
 ---
-
-## 📜 Credits & Research
-Developed on the **Deep-Forensics Research Baseline**, integrating industry-standard **SHAP** and **Scikit-learn** methodologies for transparent security analytics.
 
 > **IMPORTANT**: This platform is designed for research and monitoring purposes. Always coordinate with your Net-Ops team before enabling the automated containment (SOAR) functionality in live production environments.
